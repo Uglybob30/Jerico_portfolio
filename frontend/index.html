@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jerico - Fullstack Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Jerico, a passionate Fullstack Developer specializing in React, Node.js, and modern web technologies.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Jerico<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link btn-primary nav-btn">Contact Me</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+        <div class="container hero-content">
+            <h2 class="subtitle hidden">Hi, my name is</h2>
+            <h1 class="title hidden fade-delay-1">Jerico.</h1>
+            <h1 class="title title-secondary hidden fade-delay-2"><span class="text-gradient">I build the logic and the look.</span></h1>
+            <p class="hero-description hidden fade-delay-3">
+                I'm a Fullstack Developer passionate about writing clean, efficient code and creating highly responsive, aesthetic web applications. From designing database schemas to animating UI components, I build end-to-end solutions that solve real-world problems.
+            </p>
+            <div class="hero-actions hidden fade-delay-4">
+                <a href="#projects" class="btn-primary btn-large">View My Work</a>
+                <a href="#contact" class="btn-secondary btn-large">Get In Touch</a>
+            </div>
+            <div class="scroll-indicator hidden fade-delay-5">
+                <span class="mouse"></span>
+                <span>Scroll down</span>
+            </div>
+        </div>
+        <div class="bg-glow bg-glow-1"></div>
+        <div class="bg-glow bg-glow-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title hidden">About Me</h2>
+            <div class="about-grid hidden">
+                <div class="about-text">
+                    <p>
+                        Hello! My journey in software engineering started when I discovered the magic of bringing ideas to life through code. I am a detail-oriented <strong>Fullstack Developer</strong> who thrives in building secure, scalable, and user-centric applications.
+                    </p>
+                    <p>
+                        My expertise spans both the frontend and backend, allowing me to bridge the gap between design and functionality seamlessly. Whether it's architecting a robust RESTful API, optimizing database queries, or crafting a pixel-perfect React frontend, I focus on delivering high-quality, maintainable code.
+                    </p>
+                    <p>
+                        When I'm not coding, I'm constantly learning new technologies, contributing to open-source, and exploring the latest trends in UI/UX to ensure I stay at the cutting edge of web development.
+                    </p>
+                </div>
+                <div class="about-stats glassmorphism">
+                    <div class="stat-item">
+                        <h3>2+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Commitment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section glass-section">
+        <div class="container">
+            <h2 class="section-title hidden text-center">Technical Arsenal</h2>
+            <p class="section-subtitle hidden text-center">Technologies I use to build powerful applications.</p>
+            
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category glassmorphism hidden">
+                    <div class="skill-icon frontend-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Crafting engaging, responsive, and accessible user interfaces.</p>
+                    <ul class="skill-list">
+                        <li>HTML5, CSS3, JavaScript (ES6+)</li>
+                        <li>React, Next.js, Vue.js</li>
+                        <li>TypeScript</li>
+                        <li>Tailwind CSS, Vanilla CSS, Sass</li>
+                    </ul>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category glassmorphism hidden fade-delay-1">
+                    <div class="skill-icon backend-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                    </div>
+                    <h3>Backend Development</h3>
+                    <p>Building secure, scalable APIs and server-side logic.</p>
+                    <ul class="skill-list">
+                        <li>Node.js, Express.js</li>
+                        <li>Python, Django / FastAPI</li>
+                        <li>RESTful APIs, GraphQL</li>
+                        <li>Authentication (JWT, OAuth)</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & DBs -->
+                <div class="skill-category glassmorphism hidden fade-delay-2">
+                    <div class="skill-icon tools-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>Databases & Tools</h3>
+                    <p>Managing data securely and employing modern tooling.</p>
+                    <ul class="skill-list">
+                        <li>PostgreSQL, MySQL, MongoDB</li>
+                        <li>Git, GitHub, CI/CD</li>
+                        <li>Docker, AWS (S3, EC2)</li>
+                        <li>Jest, Mocha/Chai (Testing)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title hidden">Featured Projects</h2>
+            <p class="section-subtitle hidden">A selection of tools I've built to solve real-world problems.</p>
+            
+            <div class="project-list">
+                
+                <!-- Project 1 -->
+                <div class="project-card hidden">
+                    <div class="project-visual">
+                        <div class="mockup-placeholder ecom-bg">
+                            <span>E-Commerce Platform</span>
+                        </div>
+                    </div>
+                    <div class="project-info glassmorphism">
+                        <h3 class="project-title">Elevate E-Commerce</h3>
+                        <p class="project-desc">A full-featured e-commerce platform with a custom shopping cart, highly secure user authentication, and an integrated Stripe payment gateway. Includes an admin dashboard for inventory management.</p>
+                        <ul class="tech-tags">
+                            <li>React</li>
+                            <li>Node.js</li>
+                            <li>PostgreSQL</li>
+                            <li>Stripe API</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-primary btn-small">Live Demo &nearr;</a>
+                            <a href="#" class="btn-secondary btn-small">GitHub &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reverse hidden">
+                    <div class="project-visual">
+                        <div class="mockup-placeholder task-bg">
+                            <span>Task Management SaaS</span>
+                        </div>
+                    </div>
+                    <div class="project-info glassmorphism">
+                        <h3 class="project-title">SyncTask SaaS</h3>
+                        <p class="project-desc">A real-time collaborative task management tool. Users can create shared workspaces, assign tickets, and see live updates seamlessly without refreshing via WebSockets.</p>
+                        <ul class="tech-tags">
+                            <li>Next.js</li>
+                            <li>Express</li>
+                            <li>MongoDB</li>
+                            <li>Socket.io</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-primary btn-small">Live Demo &nearr;</a>
+                            <a href="#" class="btn-secondary btn-small">GitHub &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card hidden">
+                    <div class="project-visual">
+                        <div class="mockup-placeholder ai-bg">
+                            <span>AI Content Generator</span>
+                        </div>
+                    </div>
+                    <div class="project-info glassmorphism">
+                        <h3 class="project-title">NeuroScript AI</h3>
+                        <p class="project-desc">A robust application that leverages large language models to generate marketing copy, blog posts, and emails instantly. Features user credit tracking and secure JWT-based auth.</p>
+                        <ul class="tech-tags">
+                            <li>Vue.js</li>
+                            <li>Python (FastAPI)</li>
+                            <li>OpenAI API</li>
+                            <li>Redis</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-primary btn-small">Live Demo &nearr;</a>
+                            <a href="#" class="btn-secondary btn-small">GitHub &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reverse hidden">
+                    <div class="project-visual">
+                        <div class="mockup-placeholder chat-bg">
+                            <span>Real-Time Chat</span>
+                        </div>
+                    </div>
+                    <div class="project-info glassmorphism">
+                        <h3 class="project-title">VibeChat App</h3>
+                        <p class="project-desc">A modern, fully responsive chat application featuring direct messaging, group channels, image sharing, and read receipts. It boasts a sleek, dark-mode-first aesthetic.</p>
+                        <ul class="tech-tags">
+                            <li>React</li>
+                            <li>Firebase Auth/Firestore</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="btn-primary btn-small">Live Demo &nearr;</a>
+                            <a href="#" class="btn-secondary btn-small">GitHub &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-wrapper glassmorphism hidden">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p>I'm currently looking for new opportunities. Whether you have an entry-level position, a freelance project, or just want to say hi, my inbox is always open!</p>
+                    
+                    <div class="social-links">
+                        <a href="mailto:hello@jerico.dev" class="social-link" aria-label="Email">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            hello@jerico.dev
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            GitHub
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Let's build something amazing together!"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-full">Send Message</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Jerico. Built with pure HTML, CSS, and vanilla JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
